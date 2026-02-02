@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación - Mis 15 años Luchi</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amarante&family=Italianno&family=Monsieur+La+Doulaise&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@485&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Amarante&family=Italianno&family=Monsieur+La+Doulaise&family=Oleo+Script:wght@400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@485&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Mis XV Merlina</h1>
+            <p>¡Quiero que seas parte de este momento!
+            </p>
+            <p style="font-size: 1.2em; margin-top: 20px;">15 de Enero, 2025</p>
+            <div class="contador-container">
+               
+                </div>  
+                  <div class="contador">
+                      <div class="tiempo-box">
+                          <span class="numero" id="dias">0</span>
+                          <span class="etiqueta">Días</span>
+                      </div>
+                      <div class="tiempo-box">
+                          <span class="numero" id="horas">0</span>
+                          <span class="etiqueta">Horas</span>
+                      </div>
+                      <div class="tiempo-box">
+                          <span class="numero" id="minutos">0</span>
+                          <span class="etiqueta">Minutos</span>
+                      </div>
+                      <div class="tiempo-box">
+                          <span class="numero" id="segundos">0</span>
+                          <span class="etiqueta">Segundos</span>
+                      </div>
+                  </div>
+              </div>
+           
+            <audio id="miAudio" loop>
+                <img src="imagenes/1.jpg" alt="">
+                <source src="musica/los-locos-addams-intro-.mp3" type="audio/mpeg">
+            </audio>
+            
+            <script>
+                const audio = document.getElementById('miAudio');
+                
+                // Reproduce al primer clic en cualquier parte de la página
+                document.addEventListener('click', function() {
+                    audio.play();
+                }, { once: true }); // Solo se ejecuta una vez
+            </script>
+        </div>
+  
+    </section>
+
+   <!-- cuando -->
+   <section id="cuando">
+    <div class="icono-calendario">
+        <img src="icons/calendario.png" alt="">
+    </div>
+    <h2 class="titulo-cuando">¿Cuando?</h2>
+    <p class="fecha">15 de Enero, 2025</p>
+    <p class="hora">18:00 hs</p>
+</section>
+  <!-- Donde -->
+<section id="Donde">
+    <div class="icono-ubicacion">
+        <img src="icons/ubicacion.png" alt="">
+    </div>
+    <h2 class="titulo-Donde">¿Donde?</h2>
+    <p class="Direccion"> Cementerio número 0001</p>
+    <p class="ciudad">Westfield</p>
+</section>
+   
+
+
+
+     <!-- DressCode -->
+     
+     <section id="dresscode">
+        <div class="icono-dresscode">
+            <img src="icons/codigo-de-vestimenta.png" alt="">
+        </div>
+        <h2 class="titulo-dresscode">Dress Code</h2>
+        <p class="texto-dresscode">Elegante Sport</p>
+    </section>
+        <!-- Galería -->
+<section id="fotos">
+    <div class="slider-frame">
+    <ul>
+         <li><img src="imagenes/merlina1.png" alt=""></li>
+         <li><img src="imagenes/merlina2.png" alt=""></li>
+         <li><img src="imagenes/merlina3.png"  alt=""></li>
+         <li><img src="imagenes/merlina4.png"  alt=""></li>
+    </ul>
+    </div>
+</section>
+   <!-- fotosinvitados -->
+<section id="fotosinvitados">
+    <div class="icono-fotosinvitados">
+        <img src="icons/wired-outline-61-camera-hover-flash.webp" alt="">
+    </div>
+    <h2 class="titulo-fotosinvitados">¡Quiero ver tus fotos!</h2>
+    <p class="texto-fotosinvitados">Pueden subir todas las fotos del gran dia al albun compartido!</p>
+    
+    <button class="boton-fotosinvitados" onclick="mostrarCartel()">
+       Subi tus fotos
+    </button>
+    <!-- Cartel oculto fotos -->
+    <div id="cartel-fotosinvitados" class="cartel-overlay" style="display: none;">
+        <div class="cartel-contenido">
+            <span class="cerrar" onclick="cerrarCartel()">&times;</span>
+            <h3>¡Subi tus fotos!</h3>
+            <a href="" class="link-fotosinvitados">Drive de fotos</a><br>
+
+           
+            <button onclick="cerrarCartel()" class="boton-cerrar">Cerrar</button>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Frases -->
+    <section id="frase">
+        <h2>----------------------------</h2>
+        <h2>"Hay momentos que marcan el fin de la inocencia y el inicio de algo mucho más... interesante. Te invito a una velada donde el tiempo se detiene y las sombras son las protagonistas"</h2>
+        <h2>----------------------------</h2>
+
+    </section>
+
+ <!-- Regalo -->
+     <section id="regalo">
+        <div class="icono-regalo">
+            <img src="icons/regalo.png" alt="">
+        </div>
+        <h2 class="titulo-regalo">Regalo</h2>
+        <p class="texto-regalo">Nada es mas importante que tu presencia, si deseas hacerme un regalo sera recibido con mucho amor</p>
+      
+        <button class="boton-regalo" onclick="mostrarCartel1()">
+            Enviar regalo 
+        </button>
+        
+  <!-- Cartel oculto Regalo -->
+        <div id="cartel-regalo" class="cartel-overlay" style="display: none;">
+            <div class="cartel-contenido">
+                <span class="cerrar" onclick="cerrarCartel1()">&times;</span>
+                <h3>¡Gracias por tu cariño!</h3>
+                <p>Puedes hacer tu regalo por transferencia:</p>
+                <p><strong>CBU:</strong> XXXXXXXXXXXXXXX</p>
+                <p><strong>Alias:</strong> MERLINA.FIESTA</p>
+                <button onclick="cerrarCartel1()" class="boton-cerrar">Cerrar</button>
+            </div>
+        </div>
+    </section>
+    <section id="fotos">
+        <div class="slider-frame">
+            <img src="imagenes/merlina5.png" alt="">
+        </div>
+    </section>
+    <!-- Footer -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<footer class="footer-social">
+  <div class="footer-container">
+    <p>Te espero!!
+    </p>
+  </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
